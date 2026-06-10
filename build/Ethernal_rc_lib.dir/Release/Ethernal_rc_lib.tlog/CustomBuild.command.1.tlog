@@ -1,0 +1,20 @@
+^C:\USERS\KOCH\DOWNLOADS\NUEVA CARPETA (8)\ETHERNAL-VST\BUILD\CMAKEFILES\DE49EAF0A1087863E595D96300C0B2E7\ETHERNAL_RESOURCES.RC.RULE
+setlocal
+_deps\juce-build\tools\extras\Build\juceaide\juceaide_artefacts\Debug\juceaide.exe rcfile "C:/Users/Koch/Downloads/Nueva carpeta (8)/ethernal-vst/build/Ethernal_artefacts/JuceLibraryCode/Info.txt" "C:/Users/Koch/Downloads/Nueva carpeta (8)/ethernal-vst/build/Ethernal_artefacts/JuceLibraryCode/Ethernal_resources.rc"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KOCH\DOWNLOADS\NUEVA CARPETA (8)\ETHERNAL-VST\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Koch/Downloads/Nueva carpeta (8)/ethernal-vst" "-BC:/Users/Koch/Downloads/Nueva carpeta (8)/ethernal-vst/build" --check-stamp-file "C:/Users/Koch/Downloads/Nueva carpeta (8)/ethernal-vst/build/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

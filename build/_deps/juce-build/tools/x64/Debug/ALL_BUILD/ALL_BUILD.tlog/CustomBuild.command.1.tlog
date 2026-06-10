@@ -1,0 +1,10 @@
+^C:\USERS\KOCH\DOWNLOADS\NUEVA CARPETA (8)\ETHERNAL-VST\BUILD\_DEPS\JUCE-SRC\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Koch/Downloads/Nueva carpeta (8)/ethernal-vst/build/_deps/juce-src" "-BC:/Users/Koch/Downloads/Nueva carpeta (8)/ethernal-vst/build/_deps/juce-build/tools" --check-stamp-file "C:/Users/Koch/Downloads/Nueva carpeta (8)/ethernal-vst/build/_deps/juce-build/tools/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

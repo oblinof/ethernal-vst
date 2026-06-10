@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Koch\Downloads\Nueva carpeta (8)\ethernal-vst\build\_deps\juce-build\tools\CMakeFiles\8fed93a1a6eca41ca78079b5af713a92\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{1F52EF0E-7C69-30C8-943E-69109977560F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

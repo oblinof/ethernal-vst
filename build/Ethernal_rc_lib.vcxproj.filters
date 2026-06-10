@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Koch\Downloads\Nueva carpeta (8)\ethernal-vst\build\CMakeFiles\de49eaf0a1087863e595d96300c0b2e7\Ethernal_resources.rc.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Koch\Downloads\Nueva carpeta (8)\ethernal-vst\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="C:\Users\Koch\Downloads\Nueva carpeta (8)\ethernal-vst\build\Ethernal_artefacts\JuceLibraryCode\Ethernal_resources.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{E1CB6E84-0777-3696-AED4-AC917092706C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{E3A39F42-ADF3-3563-899D-DC77AB97F68B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
